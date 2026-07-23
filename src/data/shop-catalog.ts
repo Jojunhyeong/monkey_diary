@@ -1,0 +1,26 @@
+import type { ShopItem } from "@/types/economy";
+
+export const shopCatalog: ShopItem[] = [
+  { id: "strawberry-hat", category: "monkey-hats", slot: "hat", name: "딸기 모자", description: "몽이 머리 위에 새콤달콤 딸기 한 알", price: 18, currency: "banana", assetId: "hat-strawberry", rarity: "common", sortOrder: 1 },
+  { id: "banana-hat", category: "monkey-hats", slot: "hat", name: "바나나 모자", description: "몽이의 최애 바나나를 닮은 모자", price: 1, currency: "golden-banana", assetId: "hat-banana", rarity: "rare", sortOrder: 2 },
+  { id: "yellow-raincoat", category: "monkey-clothes", slot: "clothes", name: "노란 우비", description: "비 오는 날도 신나는 노란 우비", price: 28, currency: "banana", assetId: "clothes-raincoat", rarity: "rare", sortOrder: 3 },
+  { id: "striped-pajamas", category: "monkey-clothes", slot: "clothes", name: "줄무늬 잠옷", description: "포근한 밤을 위한 줄무늬 잠옷", price: 22, currency: "banana", assetId: "clothes-pajamas", rarity: "common", sortOrder: 4 },
+  { id: "tiny-overalls", category: "monkey-clothes", slot: "clothes", name: "작은 멜빵바지", description: "주머니에 바나나가 쏙 들어가요", price: 25, currency: "banana", assetId: "clothes-overalls", rarity: "common", sortOrder: 5 },
+  { id: "flower-pin", category: "avatar-accessories", slot: "hat", name: "꽃 머리핀", description: "몽이와 아바타가 함께 쓰는 작은 꽃", price: 14, currency: "banana", assetId: "hat-flower", rarity: "common", sortOrder: 6 },
+  { id: "mini-camera", category: "monkey-toys", slot: "held", name: "미니 카메라", description: "오늘의 순간을 찰칵 담는 장난감", price: 30, currency: "banana", assetId: "held-camera", rarity: "rare", sortOrder: 7 },
+  { id: "banana-cushion", category: "monkey-toys", slot: "held", name: "바나나 쿠션", description: "꼭 안고 졸기 좋은 푹신한 쿠션", price: 20, currency: "banana", assetId: "held-cushion", rarity: "common", sortOrder: 8 },
+  { id: "small-bed", category: "monkey-room", slot: "bed", name: "작은 침대", description: "몽이가 편안히 쉴 수 있는 침대", price: 38, currency: "banana", assetId: "bed-small", rarity: "rare", sortOrder: 9 },
+  { id: "cloud-rug", category: "monkey-room", slot: "rug", name: "구름 러그", description: "발밑이 폭신한 구름 모양 러그", price: 26, currency: "banana", assetId: "rug-cloud", rarity: "common", sortOrder: 10 },
+  { id: "potted-plant", category: "monkey-room", slot: "decoration", name: "화분", description: "방에 싱그러움을 더하는 작은 식물", price: 16, currency: "banana", assetId: "decor-plant", rarity: "common", sortOrder: 11 },
+  { id: "banana-lamp", category: "monkey-room", slot: "lighting", name: "바나나 조명", description: "포근한 노란빛이 은은하게 반짝여요", price: 1, currency: "golden-banana", assetId: "light-banana", rarity: "special", sortOrder: 12 },
+  { id: "emotion-sticker-set", category: "stickers", slot: "decoration", name: "감정 스티커 세트", description: "여덟 가지 몽이 표정 스티커", price: 15, currency: "banana", assetId: "sticker-emotions", rarity: "common", sortOrder: 13 },
+  { id: "handwriting-star-sticker", category: "stickers", slot: "decoration", name: "사각사각 별 스티커", description: "첫 손글씨 일기에만 주는 특별 스티커", price: 0, currency: "banana", assetId: "sticker-handwriting-star", rarity: "special", sortOrder: 90 },
+  { id: "first-outfit-bow", category: "monkey-hats", slot: "hat", name: "첫 코디 리본", description: "첫 코디 등록을 축하하는 리본", price: 0, currency: "banana", assetId: "hat-first-outfit-bow", rarity: "special", sortOrder: 91 },
+  { id: "record-30-trophy", category: "monkey-room", slot: "decoration", name: "30일 기록 트로피", description: "서른 날의 기록이 반짝이는 특별 장식", price: 0, currency: "banana", assetId: "decor-record-30", rarity: "special", sortOrder: 92 },
+  { id: "expression-happy", category: "monkey-toys", slot: "expression", name: "방긋 표정", description: "기본으로 사용할 수 있는 환한 표정", price: 0, currency: "banana", assetId: "expression-happy", rarity: "common", sortOrder: 93 },
+  { id: "expression-sleepy", category: "monkey-toys", slot: "expression", name: "꾸벅 표정", description: "졸음이 솔솔 오는 귀여운 표정", price: 0, currency: "banana", assetId: "expression-sleepy", rarity: "common", sortOrder: 94 },
+  { id: "pose-sitting", category: "monkey-toys", slot: "pose", name: "얌전히 앉기", description: "몽이의 기본 앉은 자세", price: 0, currency: "banana", assetId: "pose-sitting", rarity: "common", sortOrder: 95 },
+  { id: "pose-waving", category: "monkey-toys", slot: "pose", name: "손 흔들기", description: "반갑게 손을 흔드는 자세", price: 0, currency: "banana", assetId: "pose-waving", rarity: "common", sortOrder: 96 },
+  { id: "room-cream", category: "monkey-room", slot: "roomBackground", name: "크림 벽지", description: "포근한 기본 크림색 방", price: 0, currency: "banana", assetId: "room-cream", rarity: "common", sortOrder: 97 },
+  { id: "room-forest", category: "monkey-room", slot: "roomBackground", name: "숲빛 벽지", description: "차분한 세이지색 방", price: 0, currency: "banana", assetId: "room-forest", rarity: "common", sortOrder: 98 },
+];

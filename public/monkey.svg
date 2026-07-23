@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-labelledby="title">
+  <title id="title">바나나를 든 원숭이</title>
+  <g stroke="#5B3D2B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="none" d="M205 166c38-7 45 37 18 49-14 6-27-2-25-15 2-11 16-12 20-4"/>
+    <circle cx="58" cy="110" r="34" fill="#B97949"/>
+    <circle cx="202" cy="110" r="34" fill="#B97949"/>
+    <circle cx="58" cy="110" r="19" fill="#F6D6AA"/>
+    <circle cx="202" cy="110" r="19" fill="#F6D6AA"/>
+    <path fill="#A8673E" d="M72 101C64 51 92 24 130 24s66 27 58 77l-8 46H80z"/>
+    <path fill="#F8DEB5" d="M94 81c7-25 28-30 36-10 8-20 29-15 36 10 14 10 21 28 16 48-7 28-28 49-52 49s-45-21-52-49c-5-20 2-38 16-48z"/>
+    <path fill="#B97949" d="M78 158c18 16 86 16 104 0 18 14 27 39 21 67H57c-6-28 3-53 21-67z"/>
+    <circle cx="106" cy="113" r="5" fill="#4D3426" stroke="none"/>
+    <circle cx="154" cy="113" r="5" fill="#4D3426" stroke="none"/>
+    <path fill="none" d="M120 132c7 7 13 7 20 0"/>
+    <path fill="#FFD968" d="M110 177c-19 7-28 29-15 43 14-1 28-16 34-32 5 14 18 27 33 32 12-14 4-36-14-43-11-4-27-4-38 0z"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+export { diaryRepository } from "./diary.repository";
+export { handwritingRepository } from "./handwriting.repository";
+export { mediaRepository } from "./media.repository";
+export { draftRepository } from "./draft.repository";
+export { outfitRepository } from "./outfit.repository";
+export { bananaRepository } from "./banana.repository";
+export { inventoryRepository } from "./inventory.repository";
+export { shopRepository } from "./shop.repository";
+export { monkeyRepository } from "./monkey.repository";
+export { achievementRepository } from "./achievement.repository";

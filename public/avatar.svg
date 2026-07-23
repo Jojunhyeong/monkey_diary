@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 360" role="img" aria-labelledby="title">
+  <title id="title">오늘의 사용자 아바타</title>
+  <g stroke="#5B3D2B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#6E4932" d="M65 87c-7-53 27-73 65-73s72 20 65 73l-12 63H77z"/>
+    <circle cx="130" cy="103" r="60" fill="#F7D6B8"/>
+    <path fill="#6E4932" d="M73 93c3-52 33-69 60-69 35 0 58 25 58 65-20-10-32-29-39-48-8 25-38 45-79 52z"/>
+    <circle cx="108" cy="108" r="4" fill="#4D3426" stroke="none"/>
+    <circle cx="153" cy="108" r="4" fill="#4D3426" stroke="none"/>
+    <path fill="none" d="M120 126c7 6 14 6 21 0"/>
+    <circle cx="91" cy="123" r="8" fill="#F2A58E" stroke="none" opacity=".65"/>
+    <circle cx="169" cy="123" r="8" fill="#F2A58E" stroke="none" opacity=".65"/>
+    <path fill="#FFF5D8" d="M76 170c18-14 89-14 108 0l18 91H58z"/>
+    <path fill="#FFD968" d="M111 193c10-8 27-8 38 0-5 19-14 30-19 30s-14-11-19-30z"/>
+    <path fill="#C8D9A0" d="M70 252h120l-5 85h-48l-7-49-7 49H75z"/>
+    <path fill="#FFFDF8" d="M68 337h55v13H59c0-7 3-11 9-13zm69 0h55c6 2 9 6 9 13h-64z"/>
+  </g>
+</svg>
